@@ -183,7 +183,6 @@ Built and maintained by **0x74shelby** — security engineer, CTF player, occasi
 
 - 🌐 **Portfolio** — [0x74shelby.pages.dev](https://0x74shelby.pages.dev)
 - 💻 **GitHub** — [@0x74shelby](https://github.com/0x74shelby)
-- 💼 **LinkedIn** — [in/0x74shelby](https://www.linkedin.com/in/0x74shelby)
 - 🐦 **Twitter / X** — [@0x74shelby](https://x.com/0x74shelby)
 
 I built this because I kept answering the same "how do I run this box on my Mac?" question. If it saves you an hour of googling, it's done its job.
